@@ -17,3 +17,12 @@ Previously, I led the teams behind Lloyds Bank Market Intelligence and Atlas, a 
 <a href="https://github.com/ellsphillips/linked-cv"><img src="./assets/linked-cv.png" width="42" align="left" alt=""><strong>linked-cv</strong></a> &nbsp;·&nbsp; [Typst Universe](https://typst.app/universe/package/linked-cv/)<br>Show your progression at each company on a Typst CV timeline.
 
 <a href="https://github.com/ellsphillips/govsic"><img src="./assets/govsic.png" width="42" align="left" alt=""><strong>govsic</strong></a> &nbsp;·&nbsp; [PyPI](https://pypi.org/project/govsic/)<br>My first open-source package, a Python library for UK industry codes.
+
+<p>
+  <picture>
+    <source media="(max-width: 720px)" srcset="./assets/languages-small.svg">
+    <img src="./assets/languages.svg" width="100%" alt="Languages in my public repositories, weighted equally by repository. Forks, archives and this profile are excluded.">
+  </picture>
+</p>
+
+P.S. If you like the pixels, I wrote about [how we built the dither effect on ai.justice.gov.uk](https://ai.justice.gov.uk/blog/products/diving-into-the-justice-ai-website-redesign#the-pixel-dither-engine). There's a playground in the post.

@@ -1,0 +1,34 @@
+name: Refresh language chart
+
+on:
+  schedule:
+    - cron: '23 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.repository == 'ellsphillips/ellsphillips'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Read public repository languages and render both sizes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/chart.mjs
+      - name: Publish the chart if it changed
+        run: |
+          git add -- assets/languages.svg assets/languages-small.svg
+          if git diff --cached --quiet; then
+            echo "Language chart already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public repository languages"
+          git push origin HEAD:main
