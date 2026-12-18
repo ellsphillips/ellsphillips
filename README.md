@@ -1,29 +1,19 @@
-[![Header](https://raw.githubusercontent.com/ellsphillips/ellsphillips/main/banner.png "Header")](https://github.com/ellsphillips/ellsphillips)
+[![Elliott Phillips · Forward Deployed Engineer. Sadie, my German Shepherd, in the South Wales valleys.](./assets/valleys.svg)](https://ellsphillips.com/)
 
+**Hey, I'm Elliott.** I'm a software engineer from the South Wales valleys. I lead engineering for courts and tribunals at the Ministry of Justice's [Justice AI Unit](https://ai.justice.gov.uk/blog/updates/announcing-the-first-uk-government-forward-deployed-engineers).
 
-# Hello, folks! <img src="https://raw.githubusercontent.com/ellsphillips/ellsphillips/main/wave.gif" width="30px" height="30px" />
+I work with judges to build [Docket](https://pydantic.dev/case-studies/justice-ai), which answers questions about court documents, and [Judicial Transcribe](https://ai.justice.gov.uk/our-work/case-studies#judicial-transcribe), which drafts hearing records. In Docket, we check two things separately. Is the quote on the page we cite? Does it actually support the claim?
 
+Previously, I led the teams behind Lloyds Bank Market Intelligence and Atlas, a map of £4.8bn in public investment. I started out as a data scientist at the Office for National Statistics and Mastercard.
 
-I'm Elliott, a full-stack software engineer based in Cardiff currently working as Lead Software Engineer for Lloyds Bank.
+[**ellsphillips.com**](https://ellsphillips.com/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/elliott-phillips/) &nbsp;·&nbsp; [Email](mailto:elliott.phillips.dev@gmail.com)
 
-## 🤝 Connect with me
+## Open source
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elliott-phillips/)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:elliott.phillips.dev@gmail.com)
-[![PyPI](https://img.shields.io/badge/pypi-3775A9?style=flat&logo=pypi&logoColor=white)](https://pypi.org/user/ellsphillips/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=flat&logo=github&logoColor=white)](https://github.com/ellsphillips)
+<a href="https://github.com/ellsphillips/flexi"><img src="./assets/flexi.png" width="42" align="left" alt=""><strong>flexi</strong></a> &nbsp;·&nbsp; [PyPI](https://pypi.org/project/flexi/)<br>A terminal timesheet for UK flexitime. Try it with `uvx flexi --demo`.
 
-<br>
+<a href="https://github.com/ellsphillips/lineal"><img src="./assets/lineal.png" width="42" align="left" alt=""><strong>lineal</strong></a> &nbsp;·&nbsp; [Typst Universe](https://typst.app/universe/package/lineal/)<br>Turn Typst headings into slides with a running outline and progress bar.
 
-## 👨‍💻 Technologies & Tools
+<a href="https://github.com/ellsphillips/linked-cv"><img src="./assets/linked-cv.png" width="42" align="left" alt=""><strong>linked-cv</strong></a> &nbsp;·&nbsp; [Typst Universe](https://typst.app/universe/package/linked-cv/)<br>Show your progression at each company on a Typst CV timeline.
 
-![](https://img.shields.io/badge/OS-Windows-informational?style=flat&logo=windows&logoColor=white&color=ffaa68)
-![](https://img.shields.io/badge/Editor-VS_Code-informational?style=flat&logo=visual-studio-code&logoColor=white&color=ffaa68)
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=ffaa68)
-![](https://img.shields.io/badge/Code-LaTeX-informational?style=flat&logo=latex&logoColor=white&color=ffaa68)
-![](https://img.shields.io/badge/Code-TypeScript-informational?style=flat&logo=typescript&logoColor=white&color=ffaa68)
-![](https://img.shields.io/badge/Code-React-informational?style=flat&logo=react&logoColor=white&color=ffaa68)
-![](https://img.shields.io/badge/Shell-Bash-informational?style=flat&logo=gnu-bash&logoColor=white&color=ffaa68)
-![](https://img.shields.io/badge/Terminal-Git-informational?style=flat&logo=Git&logoColor=white&color=ffaa68)
-![](https://img.shields.io/badge/Tools-Docker-informational?style=flat&logo=docker&logoColor=white&color=ffaa68)
-![](https://img.shields.io/badge/Tools-Jira-informational?style=flat&logo=jira&logoColor=white&color=ffaa68)
+<a href="https://github.com/ellsphillips/govsic"><img src="./assets/govsic.png" width="42" align="left" alt=""><strong>govsic</strong></a> &nbsp;·&nbsp; [PyPI](https://pypi.org/project/govsic/)<br>My first open-source package, a Python library for UK industry codes.
