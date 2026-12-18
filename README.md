@@ -1,6 +1,6 @@
 [![Elliott Phillips · Forward Deployed Engineer. Sadie, my German Shepherd, in the South Wales valleys.](./assets/valleys.svg)](https://ellsphillips.com/)
 
-**Hey, I'm Elliott.** I'm a software engineer from the South Wales valleys. I lead engineering for courts and tribunals at the Ministry of Justice's [Justice AI Unit](https://ai.justice.gov.uk/blog/updates/announcing-the-first-uk-government-forward-deployed-engineers).
+**Hey, I'm Elliott.** I'm a software engineer from the South Wales valleys. I joined the Ministry of Justice as [one of the UK government's first three Forward Deployed Engineers](https://ai.justice.gov.uk/blog/updates/announcing-the-first-uk-government-forward-deployed-engineers). I now lead engineering for courts and tribunals in the Justice AI Unit.
 
 I work with judges to build [Docket](https://pydantic.dev/case-studies/justice-ai), which answers questions about court documents, and [Judicial Transcribe](https://ai.justice.gov.uk/our-work/case-studies#judicial-transcribe), which drafts hearing records. In Docket, we check two things separately. Is the quote on the page we cite? Does it actually support the claim?
 

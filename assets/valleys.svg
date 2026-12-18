@@ -13,6 +13,10 @@
       .name {fill:#fafafa}
       .role {fill:#d7d2cd}
     }
+    @media (max-width:600px) {
+      .name {font-size:81px;transform:translate(-9px,-5px)}
+      .role {font-size:40px;transform:translate(-12px,4px)}
+    }
     @media (prefers-reduced-motion:no-preference) {
       .ridge {animation:arrive .65s ease-out both}
       .hill {animation:land .6s cubic-bezier(.2,.7,.3,1) both}
